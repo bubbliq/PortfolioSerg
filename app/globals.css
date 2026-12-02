@@ -169,7 +169,7 @@ a {
 .hero-content:has([data-preview="Проекты"]:is(:hover, :focus-visible)) [data-title="Проекты"],
 .hero-content:has([data-preview="Это я 👋"]:is(:hover, :focus-visible)) [data-title="Это я 👋"],
 .hero-content:has([data-preview="Telegram"]:is(:hover, :focus-visible)) [data-title="Telegram"],
-.hero-content:has([data-preview="Скачать CV"]:is(:hover, :focus-visible)) [data-title="Скачать CV"] {
+.hero-content:has([data-preview="Резюме"]:is(:hover, :focus-visible)) [data-title="Резюме"] {
   transform: translateY(0);
   filter: blur(0);
   transition: transform 420ms cubic-bezier(.18,.8,.22,1) 120ms, filter 300ms ease-out 120ms;
@@ -187,7 +187,8 @@ a {
   display: flex; align-items: flex-end; justify-content: space-between;
   min-height: clamp(160px, 19vw, 280px); padding: clamp(18px, 2.4vw, 36px);
   border: 1px solid rgb(255 255 255 / .07); border-radius: 28px;
-  background: rgb(34 34 34 / .70); backdrop-filter: blur(12px);
+  background-color: #151515;
+  backdrop-filter: blur(12px);
   font-size: 18px; letter-spacing: -.035em;
 }
 .hero-tile:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }

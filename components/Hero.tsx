@@ -9,7 +9,7 @@ export function Hero() {
             <span aria-hidden="true" className="hero-word hero-name">{Array.from(site.name, (letter, i) => (
               <span key={i} style={{ animationDelay: i * 20 + 'ms' }}>{letter === ' ' ? '\u00a0' : letter}</span>
             ))}</span>
-            {['Обо мне', 'Проекты', 'Это я 👋', 'Telegram', 'Скачать CV'].map(label => (
+            {['Обо мне', 'Проекты', 'Это я 👋', 'Telegram', 'Резюме'].map(label => (
               <span key={label} aria-hidden="true" className="hero-word" data-title={label}>
                 {label}
               </span>
@@ -32,7 +32,7 @@ export function Hero() {
           </div>
           <div id="contact" className="hero-actions scroll-mt-24">
             <a data-preview="Telegram" className="hero-tile" href={site.telegram} target="_blank" rel="noreferrer">Telegram <span aria-hidden="true">↗</span></a>
-            <a data-preview="Скачать CV" className="hero-tile" href={withBase(site.cv)} download>Скачать CV <span aria-hidden="true">↓</span></a>
+            <a data-preview="Резюме" className="hero-tile" href={withBase(site.cv)} target="_blank" rel="noreferrer">Резюме <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
