@@ -189,7 +189,7 @@ function SectionBlock({ section, index }: { section: ProjectSection; index: numb
           ].map(({ label, screens }) => (
             <div key={label} className="min-w-0">
               <h4 className="mb-4 font-medium text-chalk-300">{label}</h4>
-              <div className={screens.length > 1 ? 'grid grid-cols-2 items-start gap-3' : 'max-w-xs'}>
+              <div className={screens.length > 1 ? 'grid auto-cols-fr grid-flow-col items-start gap-3' : 'max-w-xs'}>
                 {screens.map((src, i) => (
                   <a key={src} href={withBase(src)} className="block overflow-hidden rounded-xl border hairline">
                     <img src={withBase(src)} alt={[section.title, label, 'экран ' + (i + 1)].join(' — ')} loading="lazy" className="block h-auto w-full" />
