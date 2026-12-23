@@ -197,6 +197,13 @@ export const projects: Project[] = [
         rowAspect: 'tall',
         rows: [[hf('market', 1), hf('market', 3)]],
       },
+      {
+        kind: 'gallery',
+        title: 'Веб версия',
+        layout: 'fit',
+        maxWidth: 1440,
+        images: [{ src: '/projects/healthfit/web.png', alt: 'Веб-интерфейс HealthFit' }],
+      },
     ],
   },
   {
@@ -255,6 +262,13 @@ export const projects: Project[] = [
           [img('slavyanka', 7), img('slavyanka', 8), img('slavyanka', 9), img('slavyanka', 10), img('slavyanka', 11)],
           [img('slavyanka', 12), img('slavyanka', 13), img('slavyanka', 14), img('slavyanka', 15)],
         ],
+      },
+      {
+        kind: 'gallery',
+        title: 'Веб версия',
+        layout: 'fit',
+        maxWidth: 1440,
+        images: [{ src: '/projects/slavyanka/web.png', alt: 'Веб-интерфейс проекта «Славянка»' }],
       },
     ],
     outcome:
